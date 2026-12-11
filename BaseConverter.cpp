@@ -73,5 +73,9 @@ int main(){
     cout << "Decimal:     " << dec << number << endl;
     cout << "Hexadecimal  " << uppercase << hex << number << endl;
 
+    cout << "\nPress Enter or Return to exit.";
+    cin.ignore();
+    cin.get();
+
     return 0;
 }
